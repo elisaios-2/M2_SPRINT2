@@ -1,0 +1,6 @@
+Pour installer Ubuntu
+Télécharger VirtualBox, ISO d'Ubuntu Server 22.04.5.
+Création de la VM : nom srv-ubuntu-cotonou, type Linux / Ubuntu 64-bit, 2048 Mo de RAM, disque de 25 Gio.
+Installation d'Ubuntu : langue, clavier, réseau: intel PRO/1000 MT Destop(NAT), disque, nom du serveur, utilisateur karim, serveur SSH ou non.
+Première connexion : vérifier avec hostnamectl.
+Snapshot initial : création de etat-initial-propre.
